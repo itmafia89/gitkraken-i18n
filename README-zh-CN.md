@@ -1,6 +1,6 @@
 # GitKraken i18n
 
-![GitKraken](https://img.shields.io/badge/GitKraken-v12.4.0-179287?logo=gitkraken&logoColor=white)
+![GitKraken](https://img.shields.io/badge/GitKraken-v12.6.1-179287?logo=gitkraken&logoColor=white)
 ![Locales](https://img.shields.io/badge/Locales-8-blue)
 ![Status](https://img.shields.io/badge/Active-Maintained-success)
 
